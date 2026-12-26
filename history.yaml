@@ -75,13 +75,13 @@ revisions:
     glyphNotes: versions/gcbptr34/glyphs.yaml
   status: active
 coverage:
-  state: unconfirmed
+  state: confirmed
   surveyed:
-  - text: 日本法令索引の法令沿革に、本法を改正した法令の記載はない。
+  - text: 日本法令索引の法令沿革は0件（令和8年10月1日現在の法令データ）で、効力を有効とし、改正・廃止の記録はない。
     evidence:
     - source: ndl-hourei
-      locator: 法令沿革
-  - text: e-Gov法令APIの法令履歴も、制定時の1件だけを挙げる。
+      locator: 1. 法令・法案の基本情報（効力）、2. 法令沿革（0件）
+  - text: e-Gov法令APIの法令履歴も制定時の1件だけを挙げ、施行日（1947年5月3日）は収録した版と一致する。現行の版も制定時の版で、未施行の改正はない。
     evidence:
     - source: egov-revisions
       locator: revisions（1件）
