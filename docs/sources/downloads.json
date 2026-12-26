@@ -1,0 +1,107 @@
+[
+  {
+    "file": "kanpo-19461103-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "490ad17ca0b8384645f1d7636b7ed238d3b76100c7d064cecfd329a90538b50c",
+    "size": 2320233
+  },
+  {
+    "file": "kanpo-19461103-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "123e37df66c8bf1dd0cbb94423bef86a6b40865a11438e2b91b3b341edcc048d",
+    "size": 2548025
+  },
+  {
+    "file": "kanpo-19461103-3.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000003/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "34d5a6c6fea1dc420b4c9c44617069abb6dc5f5f0c01eab61595bf266883e4d5",
+    "size": 4387358
+  },
+  {
+    "file": "kanpo-19461103-4.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000004/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "3289e36aa12acb98dc43685f55e7a6f0c78f147b8a0dfe3c82a6375234504687",
+    "size": 2394371
+  },
+  {
+    "file": "kanpo-19461103-5.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000005/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "370acd1972b0f5f9e6ef9e1cb766c131771defd461318852bd0f506cc7069a34",
+    "size": 2501271
+  },
+  {
+    "file": "kanpo-19461103-6.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000006/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "ef76ba953a9e54335b4554e60510f3d526db9096905da91e26a0f8ce66804c7a",
+    "size": 2506491
+  },
+  {
+    "file": "kanpo-19461103-7.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000007/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "80f1461ac81ef79de43189a7abeb31698fe8e4aacf76d94ef9fd1e8752dfcbfd",
+    "size": 2691022
+  },
+  {
+    "file": "kanpo-19461103-8.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000008/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "ad7283a2fd8761ebec7d5f0a44d6b5078ef78563c626ce0e512f134b3958f4d9",
+    "size": 2484094
+  },
+  {
+    "file": "kanpo-19461103-9.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000009/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "79b5dd1fce92c5aea5ee7c62283854085c57a08ef324d6f78e9586c670252f76",
+    "size": 2509115
+  },
+  {
+    "file": "kanpo-19461103-10.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000010/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "23d382f5a1450c536569e3f078523dc768413bb9ac5218a5357326c7293e10ea",
+    "size": 2479004
+  },
+  {
+    "file": "kanpo-19461103-11.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000011/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "4c3036ef56794bcac27fc27636a76b8a8908382d24f9c58869013cdee0242d6a",
+    "size": 2375541
+  },
+  {
+    "file": "goshomei-nihonkenpo-014.jpg",
+    "url": "https://www.digital.archives.go.jp/api/content/item/da12/C100189146300/iiif/nihonkenpo_014.jp2/full/max/0/native.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "c0444e89717fcf47e5012fbb7372f907ee82f2b021bee5651340761e85c1ef59",
+    "size": 639949
+  },
+  {
+    "file": "goshomei-nihonkenpo-019.jpg",
+    "url": "https://www.digital.archives.go.jp/api/content/item/da12/C100189146800/iiif/nihonkenpo_019.jp2/full/max/0/native.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "d4f352155bc2b715b78bd91b82c86ad055742e8b26d390b8f6439243275cbe09",
+    "size": 586859
+  },
+  {
+    "file": "ndl-hourei-0000038277-2026-12-26.html",
+    "url": "https://hourei.ndl.go.jp/simple/detail?lawId=0000038277",
+    "retrieved": "2026-12-26",
+    "sha256": "7953a05a8d57e7c24df908d80cd3ef09105b78d2249d0b9659830d04cbd0eb7b",
+    "size": 178381
+  },
+  {
+    "file": "egov-law-revisions-321CONSTITUTION-2026-12-26.json",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/321CONSTITUTION",
+    "retrieved": "2026-12-26",
+    "sha256": "889a61b7c0431761f9edd8421c233d7d5caf2e155beb4535ba4052f9abf49ba8",
+    "size": 892
+  }
+]

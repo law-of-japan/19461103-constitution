@@ -1,0 +1,674 @@
+schemaVersion: loj-glyphs/v1alpha2
+revision: gcbptr34
+notes:
+- id: g1
+  node: 19461103-constitution/preamble
+  offset: 22
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第1段落
+  verification:
+    state: confirmed
+- id: g2
+  node: 19461103-constitution/preamble
+  offset: 46
+  recorded: 諸
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第1段落
+  verification:
+    state: confirmed
+- id: g3
+  node: 19461103-constitution/preamble
+  offset: 99
+  recorded: 禍
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第1段落
+  verification:
+    state: confirmed
+- id: g4
+  node: 19461103-constitution/preamble
+  offset: 197
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第1段落
+  verification:
+    state: confirmed
+- id: g5
+  node: 19461103-constitution/preamble
+  offset: 208
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第1段落
+  verification:
+    state: confirmed
+- id: g6
+  node: 19461103-constitution/preamble
+  offset: 226
+  recorded: 類
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第1段落
+  verification:
+    state: confirmed
+- id: g7
+  node: 19461103-constitution/preamble
+  offset: 338
+  recorded: 諸
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第2段落
+  verification:
+    state: confirmed
+- id: g8
+  node: 19461103-constitution/preamble
+  offset: 418
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第2段落
+  verification:
+    state: confirmed
+- id: g9
+  node: 19461103-constitution/preamble
+  offset: 464
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 前文第2段落
+  verification:
+    state: confirmed
+- id: g10
+  node: 19461103-constitution/preamble
+  offset: 522
+  recorded: 視
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 3コマ 3頁 前文第3段落
+  verification:
+    state: confirmed
+- id: g11
+  node: 19461103-constitution/main/article/7/paragraph/1/item/5
+  offset: 22
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 4頁 第7条第5号
+  verification:
+    state: confirmed
+- id: g12
+  node: 19461103-constitution/main/article/7/paragraph/1/item/6
+  offset: 16
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 4頁 第7条第6号
+  verification:
+    state: confirmed
+- id: g13
+  node: 19461103-constitution/main/article/9/paragraph/2
+  offset: 13
+  recorded: 海
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 4頁 第9条第2項
+  verification:
+    state: confirmed
+- id: g14
+  node: 19461103-constitution/main/article/12/paragraph/1
+  offset: 77
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第12条
+  verification:
+    state: confirmed
+- id: g15
+  node: 19461103-constitution/main/article/12/paragraph/1
+  offset: 78
+  recorded: 祉
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第12条
+  verification:
+    state: confirmed
+- id: g16
+  node: 19461103-constitution/main/article/13/paragraph/1
+  offset: 26
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第13条
+  verification:
+    state: confirmed
+- id: g17
+  node: 19461103-constitution/main/article/13/paragraph/1
+  offset: 47
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第13条
+  verification:
+    state: confirmed
+- id: g18
+  node: 19461103-constitution/main/article/13/paragraph/1
+  offset: 48
+  recorded: 祉
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第13条
+  verification:
+    state: confirmed
+- id: g19
+  node: 19461103-constitution/main/article/14/paragraph/1
+  offset: 27
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第14条第1項
+  verification:
+    state: confirmed
+- id: g20
+  node: 19461103-constitution/main/article/14/paragraph/1
+  offset: 49
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第14条第1項
+  verification:
+    state: confirmed
+- id: g21
+  node: 19461103-constitution/main/article/14/paragraph/3
+  offset: 53
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第14条第3項
+  verification:
+    state: confirmed
+- id: g22
+  node: 19461103-constitution/main/article/15/paragraph/1
+  offset: 14
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第15条第1項
+  verification:
+    state: confirmed
+- id: g23
+  node: 19461103-constitution/main/article/15/paragraph/2
+  offset: 13
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第15条第2項
+  verification:
+    state: confirmed
+- id: g24
+  node: 19461103-constitution/main/article/15/paragraph/2
+  offset: 24
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第15条第2項
+  verification:
+    state: confirmed
+- id: g25
+  node: 19461103-constitution/main/article/15/paragraph/3
+  offset: 14
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 4コマ 5頁 第15条第3項
+  verification:
+    state: confirmed
+- id: g26
+  node: 19461103-constitution/main/article/16/paragraph/1
+  offset: 15
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 6頁 第16条
+  verification:
+    state: confirmed
+- id: g27
+  node: 19461103-constitution/main/article/20/paragraph/2
+  offset: 11
+  recorded: 祝
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 6頁 第20条第2項
+  verification:
+    state: confirmed
+- id: g28
+  node: 19461103-constitution/main/article/21/paragraph/1
+  offset: 4
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 6頁 第21条第1項
+  verification:
+    state: confirmed
+- id: g29
+  node: 19461103-constitution/main/article/22/paragraph/1
+  offset: 7
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 6頁 第22条第1項
+  verification:
+    state: confirmed
+- id: g30
+  node: 19461103-constitution/main/article/22/paragraph/1
+  offset: 8
+  recorded: 祉
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 6頁 第22条第1項
+  verification:
+    state: confirmed
+- id: g31
+  node: 19461103-constitution/main/article/24/paragraph/2
+  offset: 2
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第24条第2項
+  verification:
+    state: confirmed
+- id: g32
+  node: 19461103-constitution/main/article/25/paragraph/2
+  offset: 16
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第25条第2項
+  verification:
+    state: confirmed
+- id: g33
+  node: 19461103-constitution/main/article/25/paragraph/2
+  offset: 18
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第25条第2項
+  verification:
+    state: confirmed
+- id: g34
+  node: 19461103-constitution/main/article/25/paragraph/2
+  offset: 19
+  recorded: 祉
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第25条第2項
+  verification:
+    state: confirmed
+- id: g35
+  node: 19461103-constitution/main/article/25/paragraph/2
+  offset: 21
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第25条第2項
+  verification:
+    state: confirmed
+- id: g36
+  node: 19461103-constitution/main/article/27/paragraph/1
+  offset: 7
+  recorded: 勤
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第27条第1項
+  verification:
+    state: confirmed
+- id: g37
+  node: 19461103-constitution/main/article/27/paragraph/2
+  offset: 14
+  recorded: 勤
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第27条第2項
+  verification:
+    state: confirmed
+- id: g38
+  node: 19461103-constitution/main/article/28/paragraph/1
+  offset: 0
+  recorded: 勤
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第28条
+  verification:
+    state: confirmed
+- id: g39
+  node: 19461103-constitution/main/article/28/paragraph/1
+  offset: 2
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 5コマ 7頁 第28条
+  verification:
+    state: confirmed
+- id: g40
+  node: 19461103-constitution/main/article/29/paragraph/2
+  offset: 11
+  recorded: 福
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 6コマ 8頁 第29条第2項
+  verification:
+    state: confirmed
+- id: g41
+  node: 19461103-constitution/main/article/29/paragraph/2
+  offset: 12
+  recorded: 祉
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 6コマ 8頁 第29条第2項
+  verification:
+    state: confirmed
+- id: g42
+  node: 19461103-constitution/main/article/35/paragraph/1
+  offset: 10
+  recorded: 類
+  kind: ambiguous
+  candidates:
+  - 類
+  - 類
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo
+    locator: 6コマ 8頁 第35条第1項
+  verification:
+    state: unverified
+    reason: 画像の印字がつぶれ、互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g43
+  node: 19461103-constitution/main/article/38/paragraph/1
+  offset: 9
+  recorded: 益
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 6コマ 9頁 第38条第1項
+  verification:
+    state: confirmed
+- id: g44
+  node: 19461103-constitution/main/article/38/paragraph/3
+  offset: 9
+  recorded: 益
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 6コマ 9頁 第38条第3項
+  verification:
+    state: confirmed
+- id: g45
+  node: 19461103-constitution/main/article/44/paragraph/1
+  offset: 40
+  recorded: 社
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 7コマ 10頁 第44条
+  verification:
+    state: confirmed
+- id: g46
+  node: 19461103-constitution/main/article/58/paragraph/2
+  offset: 49
+  recorded: 懲
+  kind: ambiguous
+  candidates:
+  - 懲
+  - 懲
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo
+    locator: 7コマ 11頁 第58条第2項
+  verification:
+    state: unverified
+    reason: 画像の印字がつぶれ、互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g47
+  node: 19461103-constitution/main/article/64/paragraph/1
+  offset: 5
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 8コマ 12頁 第64条第1項
+  verification:
+    state: confirmed
+- id: g48
+  node: 19461103-constitution/main/article/68/paragraph/2
+  offset: 17
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 8コマ 13頁 第68条第2項
+  verification:
+    state: confirmed
+- id: g49
+  node: 19461103-constitution/main/article/73/paragraph/1/item/3
+  offset: 29
+  recorded: 、
+  kind: illegible
+  basis: otherSource
+  evidence:
+  - source: kanpo
+    locator: 9コマ 14頁 第73条第3号
+  - source: goshomei
+    locator: 14画像 22頁 第73条第3号「事後に、」
+  verification:
+    state: confirmed
+- id: g50
+  node: 19461103-constitution/main/article/73/paragraph/1/item/7
+  offset: 16
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 9コマ 14頁 第73条第7号
+  verification:
+    state: confirmed
+- id: g51
+  node: 19461103-constitution/main/article/74/paragraph/1
+  offset: 20
+  recorded: 署
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 9コマ 14頁 第74条
+  verification:
+    state: confirmed
+- id: g52
+  node: 19461103-constitution/main/article/74/paragraph/1
+  offset: 32
+  recorded: 署
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 9コマ 14頁 第74条
+  verification:
+    state: confirmed
+- id: g53
+  node: 19461103-constitution/main/article/78/paragraph/1
+  offset: 58
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 9コマ 15頁 第78条
+  verification:
+    state: confirmed
+- id: g54
+  node: 19461103-constitution/main/article/78/paragraph/1
+  offset: 68
+  recorded: 懲
+  kind: ambiguous
+  candidates:
+  - 懲
+  - 懲
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo
+    locator: 9コマ 15頁 第78条
+  verification:
+    state: unverified
+    reason: 画像の印字がつぶれ、互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g55
+  node: 19461103-constitution/main/article/79/paragraph/3
+  offset: 12
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 9コマ 15頁 第79条第3項
+  verification:
+    state: confirmed
+- id: g56
+  node: 19461103-constitution/main/article/79/paragraph/3
+  offset: 22
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 9コマ 15頁 第79条第3項
+  verification:
+    state: confirmed
+- id: g57
+  node: 19461103-constitution/main/article/79/paragraph/3
+  offset: 40
+  recorded: 免
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 9コマ 15頁 第79条第3項
+  verification:
+    state: confirmed
+- id: g58
+  node: 19461103-constitution/main/article/80/paragraph/1
+  offset: 21
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 10コマ 16頁 第80条第1項
+  verification:
+    state: confirmed
+- id: g59
+  node: 19461103-constitution/main/article/87/paragraph/1
+  offset: 3
+  recorded: 難
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 10コマ 17頁 第87条第1項
+  verification:
+    state: confirmed
+- id: g60
+  node: 19461103-constitution/main/article/89/paragraph/1
+  offset: 29
+  recorded: 益
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 10コマ 17頁 第89条
+  verification:
+    state: confirmed
+- id: g61
+  node: 19461103-constitution/main/article/97/paragraph/1
+  offset: 22
+  recorded: 類
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 11コマ 18頁 第97条
+  verification:
+    state: confirmed
+- id: g62
+  node: 19461103-constitution/main/article/102/paragraph/1
+  offset: 25
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 11コマ 19頁 第102条
+  verification:
+    state: confirmed
+- id: g63
+  node: 19461103-constitution/main/article/102/paragraph/1
+  offset: 45
+  recorded: 、
+  kind: illegible
+  basis: otherSource
+  evidence:
+  - source: kanpo
+    locator: 11コマ 19頁 第102条
+  - source: goshomei
+    locator: 19画像 32頁 第102条「その議員は、」
+  verification:
+    state: confirmed
+- id: g64
+  node: 19461103-constitution/main/article/103/paragraph/1
+  offset: 65
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 11コマ 19頁 第103条
+  verification:
+    state: confirmed
+- id: g65
+  node: 19461103-constitution/main/article/103/paragraph/1
+  offset: 127
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo
+    locator: 11コマ 19頁 第103条
+  verification:
+    state: confirmed

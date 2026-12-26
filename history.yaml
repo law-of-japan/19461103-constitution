@@ -1,0 +1,87 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 19461103-constitution
+  label: 日本国憲法（昭和二十一年十一月三日公布）
+sources:
+- id: kanpo
+  kind: promulgation
+  title: 官報 号外 昭和21年11月3日（国立国会図書館デジタルコレクション pid/2962456）
+  uri: https://dl.ndl.go.jp/pid/2962456/1/2
+  glyphPreservation: preserved
+  fixed: sha256:490ad17ca0b8384645f1d7636b7ed238d3b76100c7d064cecfd329a90538b50c image/jpeg 1コマ; sha256:123e37df66c8bf1dd0cbb94423bef86a6b40865a11438e2b91b3b341edcc048d image/jpeg 2コマ; sha256:34d5a6c6fea1dc420b4c9c44617069abb6dc5f5f0c01eab61595bf266883e4d5 image/jpeg 3コマ; sha256:3289e36aa12acb98dc43685f55e7a6f0c78f147b8a0dfe3c82a6375234504687 image/jpeg 4コマ; sha256:370acd1972b0f5f9e6ef9e1cb766c131771defd461318852bd0f506cc7069a34 image/jpeg 5コマ; sha256:ef76ba953a9e54335b4554e60510f3d526db9096905da91e26a0f8ce66804c7a image/jpeg 6コマ; sha256:80f1461ac81ef79de43189a7abeb31698fe8e4aacf76d94ef9fd1e8752dfcbfd image/jpeg 7コマ; sha256:ad7283a2fd8761ebec7d5f0a44d6b5078ef78563c626ce0e512f134b3958f4d9 image/jpeg 8コマ; sha256:79b5dd1fce92c5aea5ee7c62283854085c57a08ef324d6f78e9586c670252f76 image/jpeg 9コマ; sha256:23d382f5a1450c536569e3f078523dc768413bb9ac5218a5357326c7293e10ea image/jpeg 10コマ; sha256:4c3036ef56794bcac27fc27636a76b8a8908382d24f9c58869013cdee0242d6a image/jpeg 11コマ
+- id: goshomei
+  kind: other
+  title: 日本国憲法・御署名原本・昭和二十一年・憲法一一月三日（国立公文書館 御30168100）
+  uri: https://www.digital.archives.go.jp/file/142415
+  glyphPreservation: preserved
+  fixed: sha256:c0444e89717fcf47e5012fbb7372f907ee82f2b021bee5651340761e85c1ef59 image/jpeg 14画像; sha256:d4f352155bc2b715b78bd91b82c86ad055742e8b26d390b8f6439243275cbe09 image/jpeg 19画像
+- id: ndl-hourei
+  kind: index
+  title: 国立国会図書館 日本法令索引 日本国憲法の法令沿革（令和8年10月1日現在の法令データ。2026年12月26日閲覧）
+  uri: https://hourei.ndl.go.jp/simple/detail?lawId=0000038277
+  fixed: docs/sources/ndl-hourei-0000038277-2026-12-26.html SHA-256 7953a05a8d57e7c24df908d80cd3ef09105b78d2249d0b9659830d04cbd0eb7b
+- id: egov-revisions
+  kind: egov
+  title: e-Gov法令API v2 法令履歴一覧 321CONSTITUTION（2026年12月26日取得）
+  uri: https://laws.e-gov.go.jp/api/2/law_revisions/321CONSTITUTION
+  fixed: docs/sources/egov-law-revisions-321CONSTITUTION-2026-12-26.json SHA-256 889a61b7c0431761f9edd8421c233d7d5caf2e155beb4535ba4052f9abf49ba8
+relations: []
+revisions:
+- id: gcbptr34
+  label: 制定時
+  origin: totalRevision
+  totallyRevises:
+    record:
+      id: gexjx765vt
+      label: 大日本帝国憲法（明治二十二年二月十一日公布）
+    relation: rel-constitution-1946
+  effective:
+    state: derived
+    raw: この憲法は、公布の日から起算して六箇月を經過した日から、これを施行する。
+    rule: 公布の日から起算して六箇月を經過した日から、これを施行する。
+    calc:
+      op: afterElapsed
+      unit: month
+      count: 6
+    base:
+      state: date
+      value: '1946-11-03'
+      raw: 昭和二十一年十一月三日
+      precision: day
+      evidence:
+      - source: kanpo
+        locator: 1コマ 官報の発行日、2コマ 上諭の日付
+      verification:
+        state: confirmed
+    value: '1947-05-03'
+    evidence:
+    - source: kanpo
+      locator: 11コマ 19頁 第100条第1項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 3コマ 2頁 〜 11コマ 19頁 題名、前文及び第1条〜第103条
+    - source: goshomei
+      locator: 14画像 22頁 第73条第3号、19画像 32頁 第102条（官報で印字が見えない読点の確認）
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/gcbptr34/glyphs.yaml
+  status: active
+coverage:
+  state: unconfirmed
+  surveyed:
+  - text: 日本法令索引の法令沿革に、本法を改正した法令の記載はない。
+    evidence:
+    - source: ndl-hourei
+      locator: 法令沿革
+  - text: e-Gov法令APIの法令履歴も、制定時の1件だけを挙げる。
+    evidence:
+    - source: egov-revisions
+      locator: revisions（1件）

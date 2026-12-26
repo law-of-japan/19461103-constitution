@@ -1,0 +1,272 @@
+schemaVersion: loj-rebuild/v1alpha2
+record:
+  id: 19461103-constitution
+legacy:
+  repository: https://github.com/law-of-japan/19461103-constitution
+  frozenAt: debde9b625d7825c51d1ad47b6cd7696da163cfe
+sourceChecks:
+- source: kanpo
+  evidence:
+  - source: kanpo
+    locator: 3コマ 2頁 〜 11コマ 19頁
+  note: 2026-12-26取得の画像を閲覧し、題名、前文と第一章〜第十一章の本文を起こした。旧字体で印刷されている。取得URL・SHA-256はdocs/sources/downloads.jsonに記載。文言の確かめにe-Gov法令検索の本文と比べた。字体の照合は未完了で、官報正誤は調べていない。
+- source: goshomei
+  evidence:
+  - source: goshomei
+    locator: 14画像 22頁 第73条第3号、19画像 32頁 第102条
+  note: 官報の画像で印字が見えない読点2か所の確認にだけ使用。
+mappings:
+- commit: debde9b625d7825c51d1ad47b6cd7696da163cfe
+  revisions: []
+  verification:
+    state: confirmed
+    reason: 旧masterの先端（凍結点）。README.mdだけを含み、本文を含まない
+- commit: 8fe3d5b4f0a34e4bc43176e4bfc799909645ca23
+  revisions: []
+  verification:
+    state: confirmed
+    reason: README.mdだけの変更で、本文を含まない
+- commit: 8fb81661c9c78e8c4f0d2428fb74203b1cd9cab1
+  revisions:
+  - gcbptr34
+  verification:
+    state: confirmed
+    reason: 前文を記入したcommit（article.md）。前文の全文を新しい本文と字ごとに比べ、差が字体と番号だけであることを確かめた
+- commit: 7226aa7bf1e07a6d35ee75db29027bfc3bb201c3
+  revisions: []
+  verification:
+    state: confirmed
+    reason: README.mdだけの変更
+- commit: 89a600f9f8a77838b59b0371a10f0a1d377ed990
+  revisions:
+  - gcbptr34
+  verification:
+    state: confirmed
+    reason: 第一条〜第六条を記入したcommit（chapter1.md）。新しい本文と字ごとに比べ、差が字体と項の番号だけであることを確かめた
+- commit: b1cd0f64f4cfe048e9c200d8c8da183c6d461aea
+  revisions:
+  - gcbptr34
+  verification:
+    state: confirmed
+    reason: 第七条〜第百三条を記入し、本文がそろったcommit。全文を新しい本文と字ごとに比べ、差がdifferencesに挙げたものだけであることを確かめた
+- commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+  revisions: []
+  verification:
+    state: confirmed
+    reason: README.mdだけの変更（旧ブランチ19461103の先端）
+pending: []
+differences:
+- revision: gcbptr34
+  class: wording
+  node: 19461103-constitution/main/chapter/2
+  recorded: 第二章
+  legacyText: 第二条
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter2.md
+  evidence:
+  - source: kanpo
+    locator: 4コマ 4頁 第二章の見出し
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: wording
+  node: 19461103-constitution/main/chapter/11
+  recorded: 第十一章
+  legacyText: 第十一条
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter11.md
+  evidence:
+  - source: kanpo
+    locator: 11コマ 19頁 第十一章の見出し
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/preamble
+  note: 旧本文は前文に見出し「前文」を立て、四つの段落に原典にない番号（「1.」〜「4.」）を付けている。原典の前文には見出しも番号もない。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: preamble.md
+  evidence:
+  - source: kanpo
+    locator: 3コマ 前文
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/4
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第4・6条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter1.md
+  evidence:
+  - source: kanpo
+    locator: 3コマ 3頁 第4条〜第6条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/9
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第9条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter2.md
+  evidence:
+  - source: kanpo
+    locator: 4コマ 4頁 第9条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/14
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第14・15・20・21・22・24・25・26・27・29・35・37・38条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter3.md
+  evidence:
+  - source: kanpo
+    locator: 4〜6コマ 5〜9頁 第14条〜第38条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/43
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第43・54・56・57・58・59・60・64条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter4.md
+  evidence:
+  - source: kanpo
+    locator: 6〜8コマ 9〜12頁 第43条〜第64条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/66
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第66・67・68条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter5.md
+  evidence:
+  - source: kanpo
+    locator: 8コマ 13頁 第66条〜第68条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/76
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第76・77・79・80・82条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter6.md
+  evidence:
+  - source: kanpo
+    locator: 9〜10コマ 15〜16頁 第76条〜第82条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/87
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第87・90条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter7.md
+  evidence:
+  - source: kanpo
+    locator: 10コマ 17頁 第87条〜第90条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/93
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第93条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter8.md
+  evidence:
+  - source: kanpo
+    locator: 10〜11コマ 17〜18頁 第93条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/96
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第96条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter9.md
+  evidence:
+  - source: kanpo
+    locator: 11コマ 18頁 第96条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/98
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第98条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter10.md
+  evidence:
+  - source: kanpo
+    locator: 11コマ 18〜19頁 第98条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/100
+  note: 旧本文は、二つ以上の項がある条の項に、原典にない番号（「1.」「2.」等）を付けている。原典の項には番号がない。この章では第100条。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter11.md
+  evidence:
+  - source: kanpo
+    locator: 11コマ 19頁 第100条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/7/paragraph/1
+  note: 旧本文は第7条の号を箇条書きで書いている。号の番号と文言は、字体の差を除き同じ。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter1.md
+  evidence:
+  - source: kanpo
+    locator: 3〜4コマ 3〜4頁 第7条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: structure
+  node: 19461103-constitution/main/article/73/paragraph/1
+  note: 旧本文は第73条の号を箇条書きで書いている。号の番号と文言は、字体の差を除き同じ。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter5.md
+  evidence:
+  - source: kanpo
+    locator: 9コマ 14頁 第73条
+  verification:
+    state: confirmed
+- revision: gcbptr34
+  class: glyph
+  count: 956
+  examples:
+  - 國（旧本文は国）
+  - 條（旧本文は条）
+  - 會（旧本文は会）
+  - 權（旧本文は権）
+  - 內（旧本文は内）
+  - 〻（旧本文は々）
+  note: 旧本文の全ファイル（preamble.md、chapter1.md〜chapter11.md）の件数。互換漢字の差と、繰返し符号の差を含む。
+  legacy:
+    commit: 76f3640254f9c0b719f501ade2835a3c133ec837
+    path: chapter4.md
+  evidence:
+  - source: kanpo
+    locator: 3コマ〜11コマ
+  verification:
+    state: unverified
+    reason: '字ごとの差の数は機械で数えた。新しい本文の字体の照合が終わっていない（text.glyphCheck: unverified）ため、原典との差としては確定していない'

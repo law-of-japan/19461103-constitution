@@ -1,0 +1,11 @@
+schemaVersion: loj/v1alpha3
+law:
+  id: 19461103-constitution
+  title: 日本國憲法
+  type: constitution
+  number: null
+  promulgatedAt: '1946-11-03'
+  language: ja
+documents:
+- path: main.md
+  parent: main
