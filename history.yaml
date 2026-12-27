@@ -71,7 +71,7 @@ revisions:
     glyphCheck: unverified
     correctionsSurveyed:
       state: unsurveyed
-      reason: 官報正誤は未調査
+      reason: 昭和22年6月19日官報第6127号136頁の正誤（官報号外10頁8行、第50条の「逮捕されず、」の読点に印刷不鮮明の分がある旨）は画像で確認済みで、本文の変更はない。ほかは、国立国会図書館デジタルコレクションで昭和21年11月から昭和22年12月までの官報を全文検索し、同年8月までは検索で見つかった正誤欄を画像でも確認した範囲では見つからなかった（2026年12月27日）。他の正誤を網羅的には調査していない
     glyphNotes: versions/gcbptr34/glyphs.yaml
   status: active
 coverage:
